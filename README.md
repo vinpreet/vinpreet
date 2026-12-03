@@ -41,21 +41,30 @@ multi-hour manual process into a check that runs in under a minute.
 
 <br>
 
-### 🚀 Featured Projects
+### 🏛️ Professional Work: Public Dashboards (ASU Decision Theater)
 
-| Project | Description | Stack |
-|---|---|---|
-| 🧮 [**recon-kit**](https://github.com/vinpreet/recon-kit) | Reconciliation engine and CLI: matches ledger vs bank data (exact, tolerance, grouped, fuzzy) and writes an Excel exceptions report | Python · pandas · openpyxl |
-| 📒 [**ledger-api**](https://github.com/vinpreet/ledger-api) | Double-entry bookkeeping REST API with balanced entries, idempotency keys, reversals and a trial balance | FastAPI · SQLAlchemy · PostgreSQL · Docker |
-| 🌐 [**recon-web**](https://github.com/vinpreet/recon-web) | Web app: upload two files, confirm the suggested column mapping and download the reconciliation report | FastAPI · HTMX · Jinja2 · Docker |
-| ⏰ [**job-runner**](https://github.com/vinpreet/job-runner) | Scheduler for recurring jobs with a hand-written cron parser, retries with backoff, run history and Slack/email alerts | Python · SQLite |
+| Dashboard | What I did |
+|---|---|
+| 📊 [**Indigenous Health Research Dashboard**](https://indigenousresearch.asu.edu/research/health-research-dashboard/) | Consolidated 2,000+ records from 4 source systems with Python ETL, resolved a 15% record overlap, and delivered self-service Tableau views that cut manual data requests by 50% |
+| 🧬 [**Biomimicry Research Heat Map: Lab to Market**](https://globalfutures.asu.edu/biomimicry-center/lab-to-market/) | Interactive heat map of about 300 ASU faculty doing nature-inspired research, built in Tableau from enterprise databases with Decision Theater; explore by researcher, department and topic |
+
+<br>
+
+### 🚀 Open-Source Projects
+
+| Project | Description | Stack | Live |
+|---|---|---|---|
+| 🧮 [**recon-kit**](https://github.com/vinpreet/recon-kit) · [**recon-web**](https://github.com/vinpreet/recon-web) | Reconciliation engine, CLI and web app: matches ledger vs bank data (exact, tolerance, grouped, fuzzy) and writes an Excel exceptions report | Python · pandas · FastAPI · HTMX | [▶ Try it](https://vinpreet.github.io/recon-playground/) |
+| 🗺️ [**research-atlas**](https://github.com/vinpreet/research-atlas) | Map who researches what at any university: researcher × topic heat map, trends and publications from OpenAlex | TypeScript · Vite · SVG | [▶ Open](https://vinpreet.github.io/research-atlas/) |
+| 📒 [**ledger-api**](https://github.com/vinpreet/ledger-api) | Double-entry bookkeeping REST API with balanced entries, idempotency keys, reversals and a trial balance | FastAPI · SQLAlchemy · PostgreSQL · Docker | |
+| ⏰ [**job-runner**](https://github.com/vinpreet/job-runner) | Scheduler for recurring jobs with a hand-written DST-aware cron parser, retries with backoff, run history and alerts | Python · SQLite | [▶ Cron playground](https://vinpreet.github.io/cron-playground/) |
 
 <br>
 
 ### 🛠 Languages and Tools
 
 <div align="left">
-  <img src="https://skillicons.dev/icons?i=python,cs,dotnet,django,flask,fastapi,postgres,mysql,rabbitmq,docker,githubactions,git,postman,azure&perline=14" height="44" alt="Tech stack" />
+  <img src="https://skillicons.dev/icons?i=python,cs,dotnet,ts,django,flask,fastapi,postgres,mysql,rabbitmq,docker,githubactions,git,postman,azure&perline=15" height="44" alt="Tech stack" />
 </div>
 
 <br>
