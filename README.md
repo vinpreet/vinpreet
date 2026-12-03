@@ -1,35 +1,43 @@
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com/?lines=Hi,%20I'm%20Vinpreet%20Bagga;Software%20Engineer;Python%20%7C%20Backend%20%7C%20Data%20Automation;I%20turn%20manual%20work%20into%20tested%20systems&font=JetBrains%20Mono&center=true&width=520&height=45&color=2563EB&vCenter=true&pause=1000&size=22" alt="Typing intro" />
+  <img src="https://readme-typing-svg.demolab.com/?lines=Hi,%20I'm%20Vinpreet%20Singh%20Bagga;Software%20Engineer%20%7C%204%2B%20years;Python%20%7C%20C%23%20%2F%20.NET%20%7C%20SQL;Backend%2C%20Microservices%20%26%20Automation&font=JetBrains%20Mono&center=true&width=540&height=45&color=2563EB&vCenter=true&pause=1000&size=22" alt="Typing intro" />
 </div>
 
 <div align="center">
   <a href="https://vinpreet.github.io"><img src="https://img.shields.io/static/v1?message=Portfolio&logo=githubpages&label=&color=2563EB&logoColor=white&style=for-the-badge" height="25" alt="Portfolio" /></a>
-  <!-- Add when ready:
-  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN/"><img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&style=for-the-badge" height="25" alt="LinkedIn" /></a>
-  <a href="mailto:YOUR-EMAIL"><img src="https://img.shields.io/static/v1?message=Email&logo=gmail&label=&color=D14836&logoColor=white&style=for-the-badge" height="25" alt="Email" /></a>
-  -->
+  <a href="mailto:vinpreetb060702@gmail.com"><img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&style=for-the-badge" height="25" alt="Email" /></a>
+  <!-- <a href="https://www.linkedin.com/in/YOUR-LINKEDIN/"><img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&style=for-the-badge" height="25" alt="LinkedIn" /></a> -->
 </div>
 
 <br>
 
 ### 👨‍💻 About Me
 
-I'm a software engineer who builds **backend services, data pipelines and automation in Python**, with a focus on
-finance operations. I like problems where data from two systems should agree but doesn't, and someone spends hours
-working out why. My approach is to automate the routine 95% and make the remaining 5% easy for a person to review.
+I'm a **Software Engineer in Tempe, AZ** with 4+ years of experience in backend development, microservices,
+enterprise workflow automation and data integration. I hold an **M.S. in Information Technology from Arizona State
+University (4.0 GPA)**.
+
+Right now I build **C# / .NET Core microservices** behind an ASP.NET Core API Gateway, connected by a **RabbitMQ**
+event bus, plus Python automation for claims and accounting teams. That includes a reconciliation tool that turned a
+multi-hour manual process into a check that runs in under a minute.
 
 **🔍 What I do**
 
-- ⚙️ **Build backend services and APIs** with FastAPI, SQLAlchemy and PostgreSQL, designed for correctness: idempotent writes, immutable records, clear errors
-- 🔄 **Automate recurring finance processes** such as reconciliations, exception reports and scheduled jobs that alert when something needs a human
-- 📊 **Process messy real-world data** from CSV and Excel exports with pandas, then produce reports people actually use
-- ✅ **Ship tested, documented code:** pytest suites, CI on every push, Docker images and one-command demos
+- ⚙️ **Backend and microservices:** .NET Core, ASP.NET Core, Django, Flask, FastAPI and RESTful APIs documented with Swagger
+- 📨 **Event-driven systems:** RabbitMQ event buses and integration event handlers that keep services in sync
+- 🔄 **Workflow automation:** Python and SQL tools that replace manual reconciliation, data entry and reporting
+- 🗄️ **Databases:** PostgreSQL and MySQL schema design, stored procedures and query optimization
+- 🔐 **Reliability and security:** authentication, RBAC, exception handling, logging and tests
+- 📊 **Reporting:** Power BI and Tableau dashboards on top of automated data pipelines
 
-**🧭 Engineering principles**
+<br>
 
-- **Correct first:** money is integer cents, never floats, and output is deterministic
-- **Explain everything:** no row silently dropped; every exception comes with a reason
-- **Easy to run:** install, demo, test, each in one command
+### 💼 Experience
+
+| Role | Company | Dates |
+|---|---|---|
+| **Software Engineer** | Ascent Administration Services, AZ | Jun 2026 – Present |
+| **Data Analyst** | ASU Decision Theater Network, AZ | May 2025 – May 2026 |
+| **Software Engineer** | Infinite Infolab, India | Jan 2022 – Jul 2024 |
 
 <br>
 
@@ -47,8 +55,17 @@ working out why. My approach is to automate the routine 95% and make the remaini
 ### 🛠 Languages and Tools
 
 <div align="left">
-  <img src="https://skillicons.dev/icons?i=python,fastapi,postgres,sqlite,docker,githubactions,git,linux,bash,html,css,vscode&perline=12" height="44" alt="Tech stack" />
+  <img src="https://skillicons.dev/icons?i=python,cs,dotnet,django,flask,fastapi,postgres,mysql,rabbitmq,docker,githubactions,git,postman,azure&perline=14" height="44" alt="Tech stack" />
 </div>
+
+<br>
+
+### 🎓 Education and Certifications
+
+- **M.S. Information Technology**, Arizona State University (May 2026, GPA 4.0/4.0)
+- **B.E. Computer Engineering**, MET's Institute of Engineering, India (May 2024, GPA 8.1/10)
+- 📜 Microsoft Azure AI Fundamentals · Microsoft Azure Fundamentals · Google Data Analytics Professional · Tableau Desktop Specialist
+- 📄 Co-authored peer-reviewed computer-vision safety research (94% detection accuracy, Python, TensorFlow, OpenCV)
 
 <br>
 
